@@ -1,4 +1,4 @@
-﻿import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { useEffect, useState } from "react";
 
 import api, {
@@ -18,6 +18,7 @@ import AdministratorsPage from "./pages/AdministratorsPage";
 import ActivityLogsPage from "./pages/ActivityLogsPage";
 import SuperadminActivityLogsPage from "./pages/SuperadminActivityLogsPage";
 import ContentPage from "./pages/ContentPage";
+import OfficialContentPage from "./pages/OfficialContentPage";
 import TagsPage from "./pages/TagsPage";
 import SuperadminTagsPage from "./pages/SuperadminTagsPage";
 import NotificationsPage from "./pages/NotificationsPage";
@@ -323,6 +324,7 @@ function App() {
             <Route path="/owner/logs" element={<ActivityLogsPage />} />
 
             <Route path="/owner/content" element={<ContentPage />} />
+            <Route path="/owner/official-content" element={<OfficialContentPage />} />
 
             <Route path="/owner/tags" element={<TagsPage />} />
 
@@ -377,6 +379,7 @@ function App() {
             <Route path="/superadmin/logs" element={<SuperadminActivityLogsPage />} />
 
             <Route path="/superadmin/content" element={<ContentPage />} />
+            <Route path="/superadmin/official-content" element={<OfficialContentPage />} />
 
             <Route path="/superadmin/tags" element={<SuperadminTagsPage />} />
 
@@ -420,6 +423,7 @@ function App() {
             <Route path="/admin/users" element={<UsersPage role="admin" />} />
 
             <Route path="/admin/content" element={<ContentPage />} />
+            <Route path="/admin/official-content" element={<OfficialContentPage />} />
 
             <Route path="/admin/tags" element={<TagsPage />} />
 

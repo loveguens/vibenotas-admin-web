@@ -13,9 +13,13 @@ type RetryableRequestConfig =
     _retry?: boolean;
   };
 
+const configuredApiUrl = import.meta.env.VITE_API_URL?.trim();
+
 const API_URL =
-  import.meta.env.VITE_API_URL ??
-  "http://localhost:3000";
+  configuredApiUrl ||
+  (import.meta.env.DEV
+    ? "http://localhost:3000"
+    : "https://vibenotas-backend-v2.onrender.com");
 
 /*
  * El access token vive únicamente
