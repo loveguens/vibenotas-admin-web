@@ -1,3 +1,4 @@
+import "./OfficialContentPage.css";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import {
   Archive,
@@ -645,7 +646,7 @@ export default function OfficialContentPage() {
   ];
 
   return (
-    <section className="space-y-6">
+    <section className="vn-official-page space-y-6">
       <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
         <div>
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-violet-700 dark:text-violet-300">
@@ -1113,13 +1114,13 @@ export default function OfficialContentPage() {
       )}
       {editorOpen && (
         <div
-          className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/60 p-4"
+          className="vn-official-editor-overlay fixed inset-0 z-[60] flex items-center justify-center bg-slate-950/60 p-4"
         >
           <div
             role="dialog"
             aria-modal="true"
             aria-labelledby="official-editor-dialog"
-            className="max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-3xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-white/10 dark:bg-[#1E293B]"
+            className="vn-official-editor-modal max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-3xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-white/10 dark:bg-[#1E293B]"
           >
             <div className="flex items-start justify-between gap-4">
               <div>
