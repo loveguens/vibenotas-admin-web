@@ -1,8 +1,9 @@
-﻿import {
+import {
   Activity,
   BarChart3,
   Bell,
   BellRing,
+  BookOpen,
   ChevronLeft,
   ChevronRight,
   Crown,
@@ -101,6 +102,12 @@ export default function Sidebar({ role, isOpen, onClose }: SidebarProps) {
       label: "Contenido",
       icon: FileText,
       path: `${basePath}/content`,
+      section: "gestion",
+    },
+    {
+      label: "Publicaciones oficiales",
+      icon: BookOpen,
+      path: `${basePath}/official-content`,
       section: "gestion",
     },
     {
